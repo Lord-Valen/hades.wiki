@@ -1,0 +1,5 @@
+* Hades Contributor Wiki
+Welcome to the Hades Contributor wiki!
+** Table of Contents
+- [[file:design-overview.md][Design Overview]]
+- [[file:text-commands.md][Text Commands]]

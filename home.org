@@ -1,0 +1,7 @@
+* Hades Wiki
+Welcome to the Hades wiki!
+** Table of Contents
+- [[file:solid-code.md][Writing SOLID Code]]
+- [[file:di.md][Dependency Injection]]
+- [[file:events.md][Events]]
+- [[file:text-commands.md][Text Commands]]
