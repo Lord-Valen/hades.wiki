@@ -4,6 +4,6 @@
 - [[Events]]
 - [[Text Commands]]
 
-* [[Contributing]
+* [[Contributing]]
 - [[Design Overview]]
 - [[Text Commands-Contrib]]
