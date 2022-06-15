@@ -1,0 +1,7 @@
+* Hades Wiki
+Welcome to the Hades wiki!
+** Table of Contents
+- [[SOLID Code]]
+- [[Dependency Injection]]
+- [[Events]]
+- [[Text Commands]]
